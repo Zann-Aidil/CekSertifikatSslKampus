@@ -16,6 +16,7 @@ class TestSslKampus(unittest.TestCase):
     def test_hitung_sisa_hari_dari_iso(self) -> None:
         kini = datetime(2026, 12, 11, 0, 0, tzinfo=timezone.utc)
         self.assertEqual(hitung_sisa_hari_ssl("2026-12-21T00:00:00Z", kini), 10)
+        self.assertEqual(terjemahkan_status_sertifikat(0)["status"], "Perlu Perpanjang")
 
     def test_evaluasi_dan_ekspor_csv(self) -> None:
         data = [{"domain": "siakad.kampus.ac.id", "expired_at": "2030-01-01T00:00:00Z"}]
